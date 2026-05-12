@@ -1,0 +1,64 @@
+Name: Amisha Pande 
+Student Number: 0772083
+
+Test: matrix_a.txt × matrix_b.txt 
+./matrix_mult matrix_a.txt matrix_b.txt 1000
+Matrix A: 10x10
+Matrix B: 10x10
+Repetitions: 1000
+Elapsed time (seconds): 0.000983
+
+./matrix_mult matrix_a.txt matrix_b.txt 5000
+Matrix A: 10x10
+Matrix B: 10x10
+Repetitions: 5000
+Elapsed time (seconds): 0.005735
+
+./matrix_mult matrix_a.txt matrix_b.txt 10000
+Matrix A: 10x10
+Matrix B: 10x10
+Repetitions: 10000
+Elapsed time (seconds): 0.015930
+
+./matrix_mult matrix_a.txt matrix_b.txt 50000
+Matrix A: 10x10
+Matrix B: 10x10
+Repetitions: 50000
+Elapsed time (seconds): 0.053219
+
+./matrix_mult matrix_a.txt matrix_b.txt 100000
+Matrix A: 10x10
+Matrix B: 10x10
+Repetitions: 100000
+Elapsed time (seconds): 0.077928
+
+Test:Different-size matrices (3x4 × 4x2)
+./matrix_mult matrix_3x4.txt matrix_4x2.txt 1000
+Matrix A: 3x4
+Matrix B: 4x2
+Repetitions: 1000
+Elapsed time (seconds): 0.000030
+
+./matrix_mult matrix_3x4.txt matrix_4x2.txt 5000
+Matrix A: 3x4
+Matrix B: 4x2
+Repetitions: 5000
+Elapsed time (seconds): 0.000306
+
+./matrix_mult matrix_3x4.txt matrix_4x2.txt 10000
+Matrix A: 3x4
+Matrix B: 4x2
+Repetitions: 10000
+Elapsed time (seconds): 0.000546
+
+./matrix_mult matrix_3x4.txt matrix_4x2.txt 50000
+Matrix A: 3x4
+Matrix B: 4x2
+Repetitions: 50000
+Elapsed time (seconds): 0.003978
+
+./matrix_mult matrix_3x4.txt matrix_4x2.txt 100000
+Matrix A: 3x4
+Matrix B: 4x2
+Repetitions: 100000
+Elapsed time (seconds): 0.004235

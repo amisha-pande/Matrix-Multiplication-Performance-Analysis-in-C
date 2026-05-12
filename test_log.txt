@@ -1,0 +1,34 @@
+Name: Amisha Pande 
+Student Number: 0772083
+
+Test 1: Identity matrix × matrix_a.txt
+./matrix_mult matrix_diagonal.txt matrix_a.txt 1
+Matrix A: 10x10
+Matrix B: 10x10
+Repetitions: 1
+Elapsed time (seconds): 0.000001 
+
+Test 2: matrix_a.txt × identity matrix
+./matrix_mult matrix_a.txt matrix_diagonal.txt 2
+Matrix A: 10x10
+Matrix B: 10x10
+Repetitions: 2
+Elapsed time (seconds): 0.000003
+
+Test 3: matrix_a.txt × matrix_b.txt
+./matrix_mult matrix_a.txt matrix_b.txt 3
+Matrix A: 10x10
+Matrix B: 10x10
+Repetitions: 3
+Elapsed time (seconds): 0.000006
+
+Test 4: Different-size matrices (3x4 × 4x2)
+./matrix_mult matrix_3x4.txt matrix_4x2.txt 4
+Matrix A: 3x4
+Matrix B: 4x2
+Repetitions: 4
+Elapsed time (seconds): 0.000001
+
+Test 5: Dimension mismatch error 
+ ./matrix_mult matrix_3x3.txt matrix_4x2.txt 5
+Dimension mismatch: A is 3x3, B is 4x2
